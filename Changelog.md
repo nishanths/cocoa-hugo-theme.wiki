@@ -4,7 +4,7 @@
 - Add Gravatar and static image support [#25](https://github.com/nishanths/cocoa-hugo-theme/pull/25), [#26](https://github.com/nishanths/cocoa-hugo-theme/pull/26)
 - Don't send Referrer header on links [#39](https://github.com/nishanths/cocoa-hugo-theme/pull/39)
 - Lowercase `config.toml` params (for hugo 0.18 compatibility) [#24](https://github.com/nishanths/cocoa-hugo-theme/pull/24)
-- Update _default/single to be same as fixed/single.html [#36](https://github.com/nishanths/cocoa-hugo-theme/pull/36)
+- Update `_default/single.html` to be same as `fixed/single.html` [#36](https://github.com/nishanths/cocoa-hugo-theme/pull/36)
 - Add RSS feed and icon [#16](https://github.com/nishanths/cocoa-hugo-theme/pull/16)
 - Fix cache buster [#32](https://github.com/nishanths/cocoa-hugo-theme/issues/32)
 
