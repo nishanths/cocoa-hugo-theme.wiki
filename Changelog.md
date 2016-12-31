@@ -7,6 +7,7 @@
 - Update `_default/single.html` to be same as `fixed/single.html` [#36](https://github.com/nishanths/cocoa-hugo-theme/pull/36)
 - Add RSS feed and icon [#16](https://github.com/nishanths/cocoa-hugo-theme/pull/16)
 - Fix cache buster [#32](https://github.com/nishanths/cocoa-hugo-theme/issues/32)
+- Use built-in google analytics: https://gohugo.io/extras/analytics/
 
 > v0.3.0
 
