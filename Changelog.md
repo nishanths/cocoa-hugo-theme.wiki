@@ -1,6 +1,11 @@
 > master
 
-nothing so far.
+- Introductory text in site header, configurable in `config.toml`:
+
+    ```
+    [params]
+    selfIntro = "Hi, this is my introduction"
+    ```
 
 > v0.4.0
 
