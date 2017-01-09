@@ -1,5 +1,7 @@
 > master
 
+> v0.4.0
+
 - Add highlight.js [#12](https://github.com/nishanths/cocoa-hugo-theme/pull/12)
 - Add Gravatar and static image support [#25](https://github.com/nishanths/cocoa-hugo-theme/pull/25), [#26](https://github.com/nishanths/cocoa-hugo-theme/pull/26)
 - Don't send Referrer header on links [#39](https://github.com/nishanths/cocoa-hugo-theme/pull/39)
