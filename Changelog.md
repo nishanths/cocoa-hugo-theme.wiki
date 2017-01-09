@@ -1,5 +1,6 @@
 > master
 
+
 > v0.4.0
 
 - Add highlight.js [#12](https://github.com/nishanths/cocoa-hugo-theme/pull/12)
