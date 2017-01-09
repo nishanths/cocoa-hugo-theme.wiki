@@ -1,6 +1,6 @@
 > master
 
-- Introductory text in site header, configurable in `config.toml`:
+- Introductory text in site header, configurable in `config.toml` ([#49](https://github.com/nishanths/cocoa-hugo-theme/pull/49)):
 
     ```
     [params]
