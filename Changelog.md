@@ -1,3 +1,5 @@
+This page is not up to date. See commits on `master` and [Releases](https://github.com/nishanths/cocoa-hugo-theme/releases) instead. 
+
 > master
 
 - Introductory text in site header, configurable in `config.toml` ([#49](https://github.com/nishanths/cocoa-hugo-theme/pull/49)):
